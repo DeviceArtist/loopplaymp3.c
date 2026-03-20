@@ -117,7 +117,7 @@ void scan_directory(const char *path)
         }
 
         // Build full path to entry
-        snprintf(full_path, sizeof(full_path), "%s%s", path, entry->d_name);
+        snprintf(full_path, sizeof(full_path), "%s/%s", path, entry->d_name);
 
         // Check if entry is a directory
         if (entry->d_type == DT_DIR)
