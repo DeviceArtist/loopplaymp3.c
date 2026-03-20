@@ -1,0 +1,1 @@
+gcc -o loopplay loopplay.c -lmpg123 -lao
